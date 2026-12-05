@@ -21,4 +21,5 @@
 * File "Initial_analysis_and_plotting.ipynb" contains the main code for plotting and analysis of the dataset.
 
 # Recreation
-This analysis can be recreated by cloning the repository and combining the notebooks given. After combining the code should be run and then the analysis is recreated.
+This analysis can be recreated by cloning the repository and running the given notebooks in order.  
+The running order is as follows: first, the Initial_analysis_and_plotting.ipynb notebook should be run, and then the second notebook, Initial_modelling_final.ipynb, should be run.
